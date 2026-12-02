@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>STUDENT REGISTRATION FORM</h1>
+  </header>
+  <main>
+  <form>
+
+  <label for="name">Enter your name</label>
+  <input type="text" id="name" placeholder="Student Name" required>
+  <br><br>
+
+
+  <label for="phonenumber">Enter your mobile number</label> 
+  <input type="tel" id="phonenumber" placeholder="phone number" required>
+
+  <label for="emailid">Enter your email-id</label>
+  <input type="email" id="emailid" placeholder="Enter your E-mail" required>
+  <br><br>
+
+  <label for="bday">Enter your dob</label>
+  <input type="date" id="bday" placeholder="Enter your date of birth" required>
+  <br><br>
+
+  <fieldset>
+    <legend>Select your gender</legend>
+    <input type="radio" id="genderchoice1" name="gender" value="male"/>
+    <label for="genderchoice1">male</label>
+
+    <input type="radio" id="genderchoice2" name="gender" value="female"/>
+    <label for="genderchoice2">female</label>
+
+    <input type="radio" id="genderchoice3" name="gender" value="other"/>
+    <label for="genderchoice3">other</label>
+  </fieldset>
+
+  <br><br>
+
+  <label for="course">Select your course</label>
+  <select name="course" id="course">
+    <option value="BSC IN PHYSICS"> BSC IN PHYSICS</option>
+     <option value="BSC IN MATHS"> BSC IN MATHS</option>
+      <option value="BSC IN CHEMISTRY"> BSC IN CHEMISTRY</option>
+       <option value="BSC IN PHYSICAL SCIENCE"> BSC IN PHYSICAL SCIENCE</option>
+        <option value="BSC IN ECONOMICS"> BSC IN ECONOMICS</option>
+         <option value="BSC IN STATICS"> BSC IN STATICS</option>
+
+  </select>
+
+  <br><br>
+
+<label for="address">Enter your address</label>
+<br>
+<textarea id="address"></textarea>
+<br><br>
+
+  <button type="submit">SUBMIT</button>
+
+</form>
+</main>
+<footer>
+  <p>copyright © </p>
+</footer>
+  
+</body>
+</html>
