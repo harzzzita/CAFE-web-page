@@ -3,71 +3,62 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Student Registration Form</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Cafe Web</title>
+   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>STUDENT REGISTRATION FORM</h1>
-  </header>
-  <main>
-  <form>
+  <h1>Welcome to Brew & Bloom Cafe</h1>
+ <nav id="navigationbar">
+  <ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#contact">Contact</a></li>
+    
+  </ul>
+ </nav>
 
-  <label for="name">Enter your name</label>
-  <input type="text" id="name" placeholder="Student Name" required>
-  <br><br>
+ <section id="home">
+  <h2>Welcome to Brew & Bloom Café</h2>
+  <h4>The air was warm and heavy with the scent of freshly ground coffee, wrapping around you like a comforting blanket.
+</h4>
+<img src="cafe.jpeg" alt="Cafe" >
 
+ </section>
 
-  <label for="phonenumber">Enter your mobile number</label> 
-  <input type="tel" id="phonenumber" placeholder="phone number" required>
+ <section id="about">
+  <h2>All you need to know about us</h2>
+  <img src="/coffee.jpeg" alt="Coffee">
+  <p>Welcome to Brew & Bloom Café
+Step into a cozy haven where the aroma of freshly ground coffee meets the charm of handcrafted treats. At Brew & Bloom, we believe every cup tells a story — from ethically sourced beans to our signature blends brewed with love.
+Our menu features artisanal coffees, soothing teas, and delightful pastries baked fresh each morning. Whether you’re here for a quick pick-me-up, a relaxed afternoon with friends, or a quiet corner to work, we’ve created a space that feels like home.
+Sip, savor, and smile — because at Brew & Bloom, it’s not just coffee, it’s comfort in a cup.</p>
 
-  <label for="emailid">Enter your email-id</label>
-  <input type="email" id="emailid" placeholder="Enter your E-mail" required>
-  <br><br>
+ </section>
 
-  <label for="bday">Enter your dob</label>
-  <input type="date" id="bday" placeholder="Enter your date of birth" required>
-  <br><br>
+ <section id="menu">
+    <h2>Our Menu</h2>
+    <ul>
+        <li>Cappuccino - ₹120</li>
+        <li>Cold Coffee - ₹150</li>
+        <li>Latte - ₹130</li>
+        <li>Chocolate Brownie - ₹100</li>
+        <li>Sandwich - ₹90</li>
+    </ul>
 
-  <fieldset>
-    <legend>Select your gender</legend>
-    <input type="radio" id="genderchoice1" name="gender" value="male"/>
-    <label for="genderchoice1">male</label>
+    <img src="/cafemenu.jpeg" alt="Check out the menu" >
+</section>
 
-    <input type="radio" id="genderchoice2" name="gender" value="female"/>
-    <label for="genderchoice2">female</label>
+<section id="contact">
+  <h2>Contact us</h2>
+  <p>Email : brewcafe@gmail.com</p>
+  <p>Contact number: 7648390284 </p>
+  <p>Address: Noida Sector-18 , near DLF mall </p>
+</section>
 
-    <input type="radio" id="genderchoice3" name="gender" value="other"/>
-    <label for="genderchoice3">other</label>
-  </fieldset>
-
-  <br><br>
-
-  <label for="course">Select your course</label>
-  <select name="course" id="course">
-    <option value="BSC IN PHYSICS"> BSC IN PHYSICS</option>
-     <option value="BSC IN MATHS"> BSC IN MATHS</option>
-      <option value="BSC IN CHEMISTRY"> BSC IN CHEMISTRY</option>
-       <option value="BSC IN PHYSICAL SCIENCE"> BSC IN PHYSICAL SCIENCE</option>
-        <option value="BSC IN ECONOMICS"> BSC IN ECONOMICS</option>
-         <option value="BSC IN STATICS"> BSC IN STATICS</option>
-
-  </select>
-
-  <br><br>
-
-<label for="address">Enter your address</label>
-<br>
-<textarea id="address"></textarea>
-<br><br>
-
-  <button type="submit">SUBMIT</button>
-
-</form>
-</main>
 <footer>
-  <p>copyright © </p>
+    <p>© 2026 Brew & Bloom Café. All Rights Reserved.</p>
 </footer>
-  
+
 </body>
 </html>
